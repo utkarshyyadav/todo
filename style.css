@@ -1,0 +1,32 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+table {
+    width: 100%;
+    margin-top: 15px;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 8px;
+    text-align: center;
+}
+
+.completed {
+    background-color: #b6f2b6; /* green */
+}
+
+.uncompleted {
+    background-color: #f7b2b2; /* red */
+}
+
+button {
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.buttons {
+    margin-bottom: 10px;
+}
